@@ -5,7 +5,7 @@ endpoints:
     service:
       basePath: /
       port: 8080
-    type: WS
+    type: REST
     networkVisibilities:
       - Public
 
