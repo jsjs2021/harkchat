@@ -1,0 +1,10 @@
+schemaVersion: 1.1
+endpoints:
+  - name: xray-ws
+    displayName: Xray WS
+    service:
+      basePath: /
+      port: 8080
+    type: WS
+    networkVisibilities:
+      - Public
